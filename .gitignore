@@ -1,0 +1,27 @@
+# Technik & Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.vscode/
+.idea/
+
+# Große KI-Modelle (YOLO, PyTorch etc.)
+*.pt
+*.pth
+*.h5
+
+# System-Müll
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/

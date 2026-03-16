@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+seaborn
+opencv-python
+ultralytics
+torch
+torchvision
+matplotlib
