@@ -2,10 +2,10 @@ import pandas as pd
 import numpy as np
 
 # 1. Daten einladen (Semikolon als Trenner beachten)
-df = pd.read_csv('animal_data_dirty.csv', sep=';')
+df = pd.read_csv('Praktikum2/animal_data_dirty.csv', sep=';')
 
 # 2. Nahezu leere Zeilen entfernen
-# Wir löschen Zeilen, die in den Kernspalten (Tier, Land, Gewicht) keine Daten haben
+# Wir löschen Zeilen, die in der spalte tier keine Daten haben
 df = df.dropna(subset=['Animal type'], how='all')
 
 # 3. Textbereinigung (Typen & Länder)
